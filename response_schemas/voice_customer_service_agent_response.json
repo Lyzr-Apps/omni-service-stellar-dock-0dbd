@@ -1,0 +1,8 @@
+{
+  "agent_name": "Voice Customer Service Agent",
+  "agent_id": "69a38a7403b0071c99839cde",
+  "description": "Handles inbound phone calls from customers. Provides spoken responses for FAQs, order tracking, technical troubleshooting, returns/refunds, and appointment scheduling. Escalates to human agents for complex cases. Uses the same business knowledge base.",
+  "agent_type": "voice",
+  "accessor": "websocket",
+  "auto_generated": true
+}

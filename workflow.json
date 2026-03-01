@@ -1,0 +1,32 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Customer Query",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "text_agent",
+      "type": "Agent",
+      "label": "Text Customer Service Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "voice_agent",
+      "type": "Agent",
+      "label": "Voice Customer Service Agent",
+      "nodeCategory": "agent"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "text_agent"
+    },
+    {
+      "source": "input_node",
+      "target": "voice_agent"
+    }
+  ]
+}

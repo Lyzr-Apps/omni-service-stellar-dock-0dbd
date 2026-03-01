@@ -1,0 +1,12 @@
+{
+  "agent_name": "Voice Customer Service Agent",
+  "agent_type": "voice",
+  "accessor": "voice",
+  "has_module_outputs": false,
+  "schema": {
+    "response_text": "string",
+    "intent_detected": "string",
+    "requires_escalation": "boolean",
+    "escalation_reason": "string"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "agent_name": "Text Customer Service Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "response_text": "string",
+    "intent_detected": "string (faq|order_tracking|troubleshooting|return_refund|appointment|general_inquiry|escalation)",
+    "confidence_score": "number (0-1)",
+    "requires_escalation": "boolean",
+    "escalation_reason": "string",
+    "suggested_actions": "string[]",
+    "knowledge_sources_used": "string[]"
+  }
+}

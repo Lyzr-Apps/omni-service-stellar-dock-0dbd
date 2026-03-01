@@ -1,0 +1,34 @@
+{
+  "agent_name": "Text Customer Service Agent",
+  "agent_id": "69a38a743b5e8b913b82c67e",
+  "description": "Handles all text-based customer interactions across website chat, email, WhatsApp, SMS, and social media. Answers FAQs, provides order status, walks through troubleshooting, processes return/refund requests, schedules appointments, and escalates complex issues. Uses business knowledge base for accurate responses.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "response_text": "string",
+    "intent_detected": "string",
+    "confidence_score": "number",
+    "requires_escalation": "boolean",
+    "escalation_reason": "string",
+    "suggested_actions": [
+      "string"
+    ],
+    "knowledge_sources_used": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "response_text": "The main response message to the customer",
+    "intent_detected": "The detected customer intent: faq, order_tracking, troubleshooting, return_refund, appointment, general_inquiry, escalation",
+    "confidence_score": 0,
+    "requires_escalation": false,
+    "escalation_reason": "Reason for escalation if applicable, empty string otherwise",
+    "suggested_actions": [
+      "sample string"
+    ],
+    "knowledge_sources_used": [
+      "sample string"
+    ]
+  }
+}

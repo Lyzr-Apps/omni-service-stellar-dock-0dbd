@@ -1,0 +1,50 @@
+{
+  "agents": {
+    "text_agent": {
+      "agent_id": "69a38a743b5e8b913b82c67e",
+      "name": "Text Customer Service Agent",
+      "description": "Handles all text-based customer interactions across website chat, email, WhatsApp, SMS, and social media. Answers FAQs, provides order status, walks through troubleshooting, processes return/refund requests, schedules appointments, and escalates complex issues. Uses business knowledge base for accurate responses.",
+      "agent_type": "json",
+      "accessor": "result",
+      "has_knowledge_base": true,
+      "provider": "google",
+      "model": "gemini-2.5-pro",
+      "temperature": 0.3,
+      "top_p": 0.95,
+      "voice_config": null,
+      "image_output_config": null,
+      "file_output": false
+    },
+    "voice_agent": {
+      "agent_id": "69a38a7403b0071c99839cde",
+      "name": "Voice Customer Service Agent",
+      "description": "Handles inbound phone calls from customers. Provides spoken responses for FAQs, order tracking, technical troubleshooting, returns/refunds, and appointment scheduling. Escalates to human agents for complex cases. Uses the same business knowledge base.",
+      "agent_type": "voice",
+      "accessor": "websocket",
+      "has_knowledge_base": true,
+      "provider": "google",
+      "model": "gemini-2.5-pro",
+      "temperature": 0.3,
+      "top_p": 0.95,
+      "voice_config": {
+        "initiator": "human",
+        "message": "",
+        "language": "English",
+        "voice": "sage"
+      },
+      "image_output_config": null,
+      "file_output": false
+    }
+  },
+  "knowledge_bases": {
+    "omniserve_kb": {
+      "rag_id": "69a38a5000c2d274880f7f84",
+      "rag_name": "omniservebusinessknowledgebasehg5h",
+      "name": "OmniServe Business Knowledge Base",
+      "description": "Business knowledge base containing FAQs, product information, company policies, troubleshooting guides, and customer service documentation for the OmniServe customer service platform."
+    }
+  },
+  "text_agent_id": "69a38a743b5e8b913b82c67e",
+  "voice_agent_id": "69a38a7403b0071c99839cde",
+  "rag_id": "69a38a5000c2d274880f7f84"
+}
